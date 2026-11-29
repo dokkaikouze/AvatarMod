@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: "Metal\uFF06\u30A8\u30CA\u30E1\u30EB"
-  m_Shader: {fileID: 4800000, guid: 57f087a000b2c1687ba083ae4f8854de, type: 3}
+  m_Shader: {fileID: 4800000, guid: 1f5101c921ac040249ec82dc99b45ea6, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
@@ -17,11 +17,8 @@ Material:
   - POI_ANISOTROPICS
   - POI_BACKLIGHT
   - POI_CLEARCOAT
-  - POI_CONTACT_SHADOWS
   - POI_MATCAP0
   - POI_RIM2
-  - POI_SQUISH
-  - POI_SSAO
   - POI_STYLIZED_StylizedSpecular
   - POI_UDIMDISCARD
   - PROP_MAINTEX
@@ -45,7 +42,6 @@ Material:
       _STOCHASTICMODE_DELIOT_HEITZ _STYLIZEDREFLECTIONMODE_LILTOON
     OriginalShader: .poiyomi/Poiyomi Pro
     OriginalShaderGUID: 57f087a000b2c1687ba083ae4f8854de
-    RenderType: Opaque
     VRCFallback: ToonDoubleSided
     _AnisoAddAnimated: 1
     _ClearCoatStrengthAnimated: 1
@@ -82,6 +78,8 @@ Material:
     _UDIMDiscardRow3_3Animated: 1
     _UzumoreAmountAnimated: 1
     _UzumoreEnabledAnimated: 1
+    thry_rendering_preset__poiyomi_Poiyomi_Pro: 0
+    thry_rendering_preset_owner: _Mode:0,1,2,3,4,5,6,7,9
   disabledShaderPasses: []
   m_LockedProperties: 
   m_SavedProperties:

@@ -2226,7 +2226,17 @@ PrefabInstance:
     - target: {fileID: 4107072712682628225, guid: 33d44a72b7fe3b2469078458c9663611,
         type: 3}
       propertyPath: parameters.Array.data[0].defaultValue
-      value: 0.08
+      value: 0.09
+      objectReference: {fileID: 0}
+    - target: {fileID: 4107072712682628225, guid: 33d44a72b7fe3b2469078458c9663611,
+        type: 3}
+      propertyPath: _modularAvatarVersionTag.MinimumVersion
+      value: 1.19.0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4107072712682628225, guid: 33d44a72b7fe3b2469078458c9663611,
+        type: 3}
+      propertyPath: _modularAvatarVersionTag.UpdatedAtVersion
+      value: 1.19.0
       objectReference: {fileID: 0}
     - target: {fileID: 4193881321210838537, guid: 33d44a72b7fe3b2469078458c9663611,
         type: 3}

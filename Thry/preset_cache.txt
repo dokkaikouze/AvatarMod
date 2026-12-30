@@ -15,6 +15,7 @@ Blu's Shading Styles/Anthro Balanced Wrapped;288888fa0d7529943a4137082063ce92
 Example/Crystal;33906e3bda9ff07479969b49abf52107
 Example/Ice;8d183e97b99f26040a156cbc60955feb
 Example/Sunglasses (Early Outline);e882f4d57a954904b8a144bdcea017ea
+Grab Pass/Super Chromatic Glass Edge Blur;e1d30aff9a3e61f4cbb7404ee2de104a
 Lighting/Full UTS2;b3ea4f0c69d93b14ca1f17342c9502fa
 Rendering/Double Sided;3015a1788cdd8dc4cb79bd921cbffb59
 Teeh's Quick Shading Models/QuickCel;3376ba1da5060904fad953f4af5802ee
@@ -142,6 +143,7 @@ Min Brightness/.1 (Glowstick);a5dc2b822da4d1a428581dfadf5f3dbb
 Min Brightness/0 (Correct);26af5cb87deb3ed4c8c2032134d84d5d
 "PBR";372d7ee2fdaa3914986be8eb2b0cdd0d
 Blu's Custom;0eb1ace2030fc5b4085d0ce62e18d84e
+Remove LV Specular;ed6126158aaa31e4693e6de184c08697
 
 m_OutlineCategory
 AudioLink/10W;4439ffc714f4ad44ab0bd637620826d7
@@ -424,3 +426,39 @@ Eyes over hair / Body (RenderQueue must be less than Hair);2d376c758a7e2b242aeb1
 Eyes over hair / Eye (RenderQueue must be less than hair);5cf16c95560282047908bcfff06e446c
 Eyes over hair / Hair (RenderQueue 2000);e174c5d3a58ccc94485ccecee53382be
 Stencilled Outline;d0965c132fc7cd14cbe2fdab2f6c8f27
+
+m_grabPassCategory
+Super Chromatic Edge Blur;0b11d7fe043b9e54285a5b6faf59e63a
+
+m_start_Blur
+Edge Blur;0b11d7fe043b9e54285a5b6faf59e63a
+
+m_start_Refraction
+Super Chromatic;0b11d7fe043b9e54285a5b6faf59e63a
+
+m_start_GrabPassAdvanced
+Override Base Alpha;a35ccbbc0c821a8468f45e237e493ef9
+Use Base Alpha;b5c950b9f40b21745886db59d82c0383
+
+m_start_Decal0
+Special/SFES;bbc7b97d3bfdc4a4890562c2c14a617c
+Special/SFES (Requires Outlines);3a3a429098f88484d9ca1e4a1fde00f9
+
+m_start_Decal1
+Special/SFES;bbc7b97d3bfdc4a4890562c2c14a617c
+Special/SFES (Requires Outlines);3a3a429098f88484d9ca1e4a1fde00f9
+
+m_start_Decal2
+Special/SFES;bbc7b97d3bfdc4a4890562c2c14a617c
+Special/SFES (Requires Outlines);3a3a429098f88484d9ca1e4a1fde00f9
+
+m_start_Decal3
+Special/SFES;bbc7b97d3bfdc4a4890562c2c14a617c
+Special/SFES (Requires Outlines);3a3a429098f88484d9ca1e4a1fde00f9
+
+m_start_PoiBubbles
+Aquarium;7f422ea5391a499fa4b262c76dd70834
+Boiling;bddd83f9ba1041ae837e5bf124446b16
+Champagne Streams;49b7f6d5ba3a411781e169b340390091
+Heart Bubbles;a31f5647c769423a8449de482764c57e
+Soda Fizz;98b12c47ead647ff8a63b2e50b34852d
